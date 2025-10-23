@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #001f3f, #007acc);
+  color: #fff;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1.5em 0;
+  border-bottom: 2px solid #00baff;
+  backdrop-filter: blur(10px);
+}
+
+/* LOGIN & SIGNUP PAGE */
+.login-bg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 2em;
+  border-radius: 15px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease;
+}
+
+.login-container:hover {
+  transform: translateY(-5px);
+}
+
+.login-container h2 {
+  margin-bottom: 10px;
+}
+
+.login-container .subtitle {
+  font-size: 0.95em;
+  color: #cdeaff;
+  margin-bottom: 20px;
+}
+
+.login-form input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  outline: none;
+}
+
+.login-form input::placeholder {
+  color: #e3f6ff;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  background: #00aaff;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-form button:hover {
+  background: #00bfff;
+  box-shadow: 0 0 10px #00baff;
+}
+
+/* HOME PAGE */
+.banner {
+  position: relative;
+  text-align: center;
+}
+
+.banner-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 1em;
+  object-fit: cover;
+  max-height: 350px;
+}
+
+.banner-text {
+  margin-top: 1em;
+  padding: 1em;
+}
+
+/* ✅ DESCRIPTION SECTION */
+.description {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 2em;
+  margin: 2em auto;
+  width: 85%;
+  line-height: 1.6em;
+  color: #e0f7ff;
+  text-align: left;
+  backdrop-filter: blur(8px);
+}
+
+.description h2 {
+  color: #ffffff;
+  margin-bottom: 0.5em;
+  border-bottom: 2px solid #00baff;
+  display: inline-block;
+}
+
+/* ✅ FEATURES SECTION */
+.features {
+  padding: 2em;
+}
+
+.features h2 {
+  color: #fff;
+  margin-bottom: 1em;
+  border-bottom: 2px solid #00baff;
+  display: inline-block;
+}
+
+.feature-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5em;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.1);
+  width: 250px;
+  padding: 1em;
+  border-radius: 10px;
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 4px 15px rgba(0, 191, 255, 0.3);
+}
+
+.feature-card img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.feature-card h4 {
+  color: #00baff;
+}
+
+.buttons {
+  margin-top: 2em;
+}
+
+.primary-btn,
+.secondary-btn {
+  background: #00aaff;
+  border: none;
+  padding: 0.8em 1.5em;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 5px;
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+.secondary-btn {
+  background: #004d80;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00baff;
+}
+
+/* WORKOUTS */
+.workout-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1em;
+  padding: 1em;
+}
+
+.workout-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 1em;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+.workout-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.workout-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 191, 255, 0.3);
+}
+
+/* CALENDAR */
+.calendar-container {
+  padding: 2em;
+}
+
+#datePicker,
+#note {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+}
+
+#saveNote {
+  background: #00aaff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#saveNote:hover {
+  background: #00c3ff;
+  box-shadow: 0 0 10px #00baff;
+}
+
+.notes-section {
+  margin-top: 1em;
+  text-align: left;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .login-container {
+    width: 90%;
+  }
+
+  .description,
+  .features {
+    width: 95%;
+    padding: 1.5em;
+  }
+
+  .feature-card {
+    width: 90%;
+  }
+}

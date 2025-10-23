@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Virtual Fitness</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <h1 class="logo">Virtual Fitness</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="workouts.html">Workouts</a>
+        <a href="calendar.html">Calendar</a>
+        <a href="home.html" class="onclick">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="home-container">
+    <section class="banner">
+      <img src="https://cdn.pixabay.com/photo/2016/11/18/19/07/fitness-1839086_960_720.jpg" alt="Workout Banner" class="banner-img">
+      <div class="banner-text">
+        <h2>Welcome to <span class="highlight">Virtual Fitness</span></h2>
+        <p>Train smarter with guided workouts, video tutorials, and progress tracking powered by Hyperhuman API.</p>
+      </div>
+    </section>
+
+    <section class="home-description">
+      <h2>About <span class="highlight">Virtual Fitness</span></h2>
+      <p>Personalized routines, trainer videos, and progress tracking to help you reach your fitness goals anytime, anywhere.</p>
+    </section>
+
+    <section class="features">
+      <h2>Our Features</h2>
+      <div class="feature-grid">
+        <div class="feature-card" onclick="location.href='workouts.html'"><h4>Personalized Workouts</h4><p>Exercises tailored to your level.</p></div>
+        <div class="feature-card" onclick="location.href='calendar.html'"><h4>Schedule & Calendar</h4><p>Plan your workouts and stay consistent.</p></div>
+        <div class="feature-card"><h4>Video Guidance</h4><p>Follow trainer demonstrations.</p></div>
+        <div class="feature-card"><h4>Progress Tracking</h4><p>Monitor your improvements easily.</p></div>
+      </div>
+    </section>
+
+    <div class="buttons">
+      <button class="primary-btn" onclick="location.href='workouts.html'">Start Workout</button>
+      <button class="secondary-btn" onclick="location.href='calendar.html'">View Calendar</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Virtual Fitness. All rights reserved.</p>
+  </footer>
+
+  <script>
+  window.addEventListener("DOMContentLoaded", () => {
+    const isLoggedIn = localStorage.getItem("isLoggedIn");
+    if (!isLoggedIn) {
+      alert("Please log in first!");
+      window.location.href = "login.html";
+    }
+  });
+
+  function logoutUser() {
+    localStorage.removeItem("isLoggedIn");
+    alert("You have logged out successfully.");
+    window.location.href = "login.html";
+  }
+</script>
+
+</body>
+</html>
